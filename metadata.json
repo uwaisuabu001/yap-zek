@@ -1,0 +1,7 @@
+{
+  "name": "İstanbul Müze Haritası",
+  "description": "İstanbul'daki müzeleri keşfetmek için modern bir harita uygulaması. Leaflet.js, OpenStreetMap ve Nominatim API ile güçlendirilmiştir.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
